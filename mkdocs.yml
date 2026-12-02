@@ -1,4 +1,5 @@
 site_name: 我的技术文档
+site_url: https://jwt126316.github.io/JWTgithub-actions-practice/
 theme:
   name: material
 nav:
